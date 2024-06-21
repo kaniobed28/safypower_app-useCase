@@ -1,0 +1,24 @@
+import 'package:flutter/material.dart';
+import 'package:safypower_app/reuseable/company_logo.dart';
+import 'package:safypower_app/reuseable/custom_elevated_button.dart';
+import 'package:safypower_app/reuseable/custom_text_form_field.dart';
+
+class AuthScreen extends StatelessWidget {
+  const AuthScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return   Column(
+        children: [
+          const CompanyLogo(),
+          const Text("Créer votre compte"),
+          const Text("Veuillez renseigner votre numéro de téléphone"),
+          const CustomTextFormField(hintText: "number",),
+          CustomElevatedButton(elevatedButtonChild: const Text("press"),onPressed: (){},),
+        ],
+  
+    );
+  }
+}
+
+
