@@ -12,6 +12,6 @@ class CustomElevatedButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ElevatedButton(onPressed: onPressed, child: elevatedButtonChild);
+    return ElevatedButton(onPressed: onPressed, child: elevatedButtonChild,);
   }
 }

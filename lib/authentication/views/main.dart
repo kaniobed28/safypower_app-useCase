@@ -9,23 +9,73 @@ class AuthScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return   Column(
+      final double screenHeight = MediaQuery.of(context).size.height;
+
+    return Center(
+      child: Column(
         children: [
+           SizedBox(height: screenHeight*0.15,),
+          // space between the top and the logo
           const CompanyLogo(),
-          const Text("Créer votre compte"),
-          const Text("Veuillez renseigner votre numéro de téléphone"),
-          const CustomTextFormField(hintText: "number",),
-          CustomElevatedButton(elevatedButtonChild: const Text("Envoyer le code de verification"),onPressed: (){},),
-          const Text("Sinon, créer un compte avec"),
-            Row(
-            children: [
-              CustomSignUpWith(assetPath: "assets/images/google.png",onPressed: (){},),
-              CustomSignUpWith(assetPath: "assets/images/google.png",onPressed: (){},),
-              CustomSignUpWith(assetPath: "assets/images/google.png",onPressed: (){},),
-            ],
+          // space between the logo and Créer votre compte
+           SizedBox(height: screenHeight*0.04,),
+          Text(
+            "Créer votre compte",
+            style: Theme.of(context).textTheme.headlineSmall,
           ),
+          SizedBox(height: screenHeight*0.018,),
+          Text(
+            "Veuillez renseigner votre numéro de téléphone",
+            style: Theme.of(context).textTheme.bodySmall,
+          ),
+          SizedBox(height: screenHeight*0.05,),
+          const Padding(
+            padding: EdgeInsets.all(8.0),
+            child: CustomTextFormField(
+              hintText: "number",
+            ),
+          ),
+          SizedBox(height: screenHeight*0.04,),
+          Padding(
+            padding: const EdgeInsets.all(8.0),
+            child: CustomElevatedButton(
+              elevatedButtonChild: Text(
+                "Envoyer le code de verification",softWrap: false,
+                style: Theme.of(context).textTheme.bodyMedium,
+              ),
+              onPressed: () {},
+            ),
+          ),
+          SizedBox(height: screenHeight*0.04,),
+           Text("Sinon, créer un compte avec",style: Theme.of(context).textTheme.bodyLarge,),
+          SizedBox(height: screenHeight*0.04,),
+          Row(
+        children: [
+      const SizedBox(width: 50,),
+      Expanded(
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+          children: [
+            CustomSignUpWith(
+              assetPath: "assets/images/google.png",
+              onPressed: () {},
+            ),
+            CustomSignUpWith(
+              assetPath: "assets/images/google.png",
+              onPressed: () {},
+            ),
+            CustomSignUpWith(
+              assetPath: "assets/images/google.png",
+              onPressed: () {},
+            ),
+          ],
+        ),
+      ),
+      const SizedBox(width: 50,),
         ],
-  
+      )
+        ],
+      ),
     );
   }
 }
