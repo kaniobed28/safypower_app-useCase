@@ -29,4 +29,6 @@ ThemeData lightTheme = ThemeData(
       ),
     ),
   ),
+
+  scaffoldBackgroundColor: Colors.grey.shade200
 );

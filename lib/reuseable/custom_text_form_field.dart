@@ -12,12 +12,11 @@ class CustomTextFormField extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      padding: EdgeInsets.all(5),
+      padding: const EdgeInsets.all(5),
       decoration: BoxDecoration(
-        color: const Color.fromARGB(255, 255, 255, 255),
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: Colors.transparent)
-      ),
+          color: const Color.fromARGB(255, 255, 255, 255),
+          borderRadius: BorderRadius.circular(20),
+          border: Border.all(color: Colors.transparent)),
       child: Container(
         // padding: EdgeInsets.all(0),
         decoration: BoxDecoration(
@@ -28,15 +27,24 @@ class CustomTextFormField extends StatelessWidget {
               color: Colors.grey.withOpacity(0.5),
               spreadRadius: 2,
               blurRadius: 5,
-              offset: Offset(0, -3), // changes the position of the shadow
+              offset: const Offset(0, -3),
             ),
           ],
         ),
         child: TextFormField(
+          keyboardType: TextInputType.phone,
+          validator: (value) {
+            if (value == null || value.isEmpty) {
+              return 'Please enter some text';
+            }
+            return null;
+          },
           decoration: InputDecoration(
-            hintText: hintText, prefixIcon: prefixIcon,
+            hintText: hintText, prefixIcon: prefixIcon,prefixIconColor:const Color(0xFFC4C4C4),
             // I must style hint text here
-            hintStyle: const TextStyle(),
+            hintStyle: const TextStyle(
+              color: Color(0xFFC4C4C4),
+            ),
             border: InputBorder.none,
           ),
         ),
