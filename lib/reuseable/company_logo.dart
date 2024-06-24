@@ -18,13 +18,13 @@ class CompanyLogo extends StatelessWidget {
       child: Container(
       decoration:  BoxDecoration(shape: BoxShape.circle,
        border: Border.all(
-                color: Color.fromARGB(255, 193, 192, 192).withOpacity(0.5), // Change the border color as needed
+                color: const Color.fromARGB(255, 193, 192, 192).withOpacity(0.5), // Change the border color as needed
                 width: 0.50, // Adjust the width of the border
               ),),
       
       child:  CircleAvatar(
         radius: 80,
-        backgroundImage: AssetImage("assets/images/logosite.png"),
+        backgroundImage: const AssetImage("assets/images/Logo_real.png"),
         backgroundColor: Colors.grey.shade200,
       ),
     ),
