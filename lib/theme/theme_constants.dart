@@ -8,7 +8,7 @@ ThemeData lightTheme = ThemeData(
     displayMedium: TextStyle(fontSize: 36, fontWeight: FontWeight.bold),
     displaySmall: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
     headlineLarge: TextStyle(fontSize: 45, fontWeight: FontWeight.bold),
-    headlineMedium: TextStyle(fontSize: 40, fontWeight: FontWeight.bold),
+    headlineMedium: TextStyle(fontSize: 40, fontWeight: FontWeight.bold,color: Color( 0xFF132FBA)),
     headlineSmall: TextStyle(fontSize: 32, fontWeight: FontWeight.bold),
     titleLarge: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
     titleMedium: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
