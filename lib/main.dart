@@ -3,6 +3,7 @@ import 'package:get/get.dart';
 import 'package:safypower_app/app_home.dart';
 import 'package:safypower_app/authentication/views/login.dart';
 import 'package:safypower_app/main-board/views/main.dart';
+import 'package:safypower_app/maps/views/main.dart';
 import 'package:safypower_app/theme/theme_constants.dart';
 
 void main() {
@@ -16,7 +17,7 @@ class MainApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return  GetMaterialApp(
       theme: lightTheme,
-      home: const Home(),
+      home: const MapScreen(),
     );
   }
 }
