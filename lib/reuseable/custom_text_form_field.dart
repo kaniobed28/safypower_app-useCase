@@ -32,6 +32,7 @@ class CustomTextFormField extends StatelessWidget {
           ],
         ),
         child: TextFormField(
+          
           keyboardType: TextInputType.phone,
           validator: (value) {
             if (value == null || value.isEmpty) {

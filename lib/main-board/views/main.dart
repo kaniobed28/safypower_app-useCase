@@ -109,7 +109,7 @@ class MainBoard extends StatelessWidget {
                       ],
                     ),
                   ),
-                )
+                ),
               ],
             ),
           ),

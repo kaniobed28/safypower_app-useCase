@@ -18,7 +18,7 @@ ThemeData lightTheme = ThemeData(
     bodySmall: TextStyle(fontSize: 16,color: Color( 0xFFC4C4C4)),
     labelLarge: TextStyle(fontSize: 14, fontWeight: FontWeight.w500),
     labelMedium: TextStyle(fontSize: 12, fontWeight: FontWeight.w500),
-    labelSmall: TextStyle(fontSize: 10, fontWeight: FontWeight.w500),
+    labelSmall: TextStyle(fontSize: 16, fontWeight: FontWeight.w500, color: Color( 0xFFEEEEEE),),
     
   ),
   elevatedButtonTheme: ElevatedButtonThemeData(
